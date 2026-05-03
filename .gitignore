@@ -1,0 +1,10 @@
+node_modules
+.npm-cache
+.next
+.vercel
+.env
+.env*.local
+dist
+coverage
+*.log
+prisma/dev.db
